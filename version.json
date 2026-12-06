@@ -1,5 +1,9 @@
 {
     "version": "1.0.1",
-    "changelog": "Testing Version Checker",
+    "changelog": [
+        "Improved application stability.",
+        "Updated dashboard layout.",
+        "Fixed minor bugs."
+    ],
     "mandatory": false
 }
